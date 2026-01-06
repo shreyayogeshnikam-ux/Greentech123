@@ -1,7 +1,6 @@
 streamlit
 numpy
-
-pickle
 seaborn
-scilit-learn
-matplotib
+scikit-learn
+matplotlib
+
